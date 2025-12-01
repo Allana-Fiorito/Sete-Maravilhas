@@ -1,0 +1,22 @@
+body{
+    text-align: center;
+    margin: 50px;
+}
+img{
+    width: 70%;
+}
+p{
+    text-align: justify;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 22px;
+}
+li{
+    text-align: justify;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 22px;
+    list-style-type: square;
+}
+a{
+    color: darkblue;
+    text-decoration: none;
+}
